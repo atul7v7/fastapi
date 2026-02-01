@@ -13,3 +13,10 @@ dependencies = [
 members = [
     "test",
 ]
+
+[dependency-groups]
+dev = [
+    "black>=26.1.0",
+    "pre-commit>=4.5.1",
+    "ruff>=0.14.14",
+]
